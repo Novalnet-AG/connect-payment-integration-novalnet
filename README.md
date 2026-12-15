@@ -220,9 +220,3 @@ Deutschland<br>
 E-mail: sales@novalnet.de<br>
 Tel: +49 89 9230683-20<br>
 Web: www.novalnet.de
-
-## Licenses
-
-As a European Payment institution, Novalnet holds all necessary payment licenses to accept and process payments worldwide. We also comply with European data protection regulations to guarantee advanced data protection worldwide.
-
-See here for [Freeware License Agreement](https://www.novalnet.com/payment-plugins-free-license/).	

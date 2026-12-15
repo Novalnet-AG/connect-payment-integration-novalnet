@@ -48,12 +48,11 @@ For detailed documentation and other technical inquiries, please send us an emai
 - WeChat Pay
 - Trustly
 - Blik
-- Payconiq
 - TWINT
 - Pix                      
 - Boleto                      
 - Bizum 
-- Bancomcat Pay               
+- BANCOMAT Pay               
 - Kakao Pay                    
 - Naver Pay                    
 
